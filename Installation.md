@@ -3,7 +3,7 @@ Please decide first which section your are going to follow. Then, follow all ste
 # Installation for servers without a multiworld plugin
 1. Make sure the server is stopped.
 2. Place [WorldGeneratorApi.jar](https://github.com/rutgerkok/WorldGeneratorApi/releases) in the `./plugins/` folder, if it is not already there.
-3. Place [Pancake.jar](https://github.com/rutgerkok/Pancake/releases) in the `./plugins/` folder.
+3. Place [Pancake.jar](https://github.com/rutgerkok/PancakeWorldGenerator/releases) in the `./plugins/` folder.
 4. Open up your `./bukkit.yml` file, and add the following lines at the end of the file:
 
    ```yaml
@@ -23,7 +23,7 @@ Done! Remember: Pancake will only affect newly generated terrain. If you change 
 
 # Installation for servers with Multiverse
 1. Place [WorldGeneratorApi.jar](https://github.com/rutgerkok/WorldGeneratorApi/releases) in the `./plugins/` folder, if it is not already there.
-2. Place [Pancake.jar](https://github.com/rutgerkok/Pancake/releases) in the `./plugins/` folder.
+2. Place [Pancake.jar](https://github.com/rutgerkok/PancakeWorldGenerator/releases) in the `./plugins/` folder.
 3. (Re)start the server.
 4. Use `/mv create your_world_name_here normal -g Pancake` to create a new world using Dough.
 
@@ -32,6 +32,6 @@ Done! Remember: Dough will only affect newly generated terrain. If you change an
 
 # Installation for servers with another multiworld plugin
 1. Place [WorldGeneratorApi.jar](https://github.com/rutgerkok/WorldGeneratorApi/releases) in the `./plugins/` folder, if it is not already there.
-2. Place [Pancake.jar](https://github.com/rutgerkok/Pancake/releases) in the `./plugins/` folder.
+2. Place [Pancake.jar](https://github.com/rutgerkok/PancakeWorldGenerator/releases) in the `./plugins/` folder.
 3. (Re)start the server.
 4. Look up the documentation of your multiworld plugin, and find out how to use a custom terrain generator. Use `Pancake` as the name of the custom terrain generator.
